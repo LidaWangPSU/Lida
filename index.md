@@ -37,13 +37,6 @@ My CV is <a href="https://drive.google.com/file/d/1vP8bb642gygZC8j9zwBG1buyya5Y0
 
 † Co-first authors. Full list on <a href="https://scholar.google.com/citations?user=HpcTwCMAAAAJ" target="_blank">Google Scholar</a>.
 
-## Honors {#honors}
-- [2026] ASHG Postdoctoral Trainee Research Excellence **Finalist** (18/900)
-- [2024] Vernon M. Chinchilli, PhD Award for Excellence in Biostatistics, Penn State University
-- [2024] ASHG Predoctoral Trainee Research Excellence Semi-Finalist (60/900)
-- [2023] ASHG Predoctoral Trainee Research Excellence **Finalist** (18/900)
-- [2023] Finkelstein Memorial Trainee Research Award, Penn State University
-
 ## Press {#press}
 - [2025] <a href="https://www.psu.edu/news/research/story/new-technique-maps-genetic-variants-driving-neurodegenerative-disease-risk" target="_blank"> Penn State News</a> features our BASIC work.
 - [2025] <a href="https://www.psu.edu/news/research/story/qa-how-can-drug-repurposing-lower-drug-costs-and-improve-care" target="_blank"> Penn State News</a> features our JOBS work.
