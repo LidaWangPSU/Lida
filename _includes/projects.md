@@ -11,7 +11,7 @@
   </div>
 
   <div class="col-sm-9" style="position: relative; padding-right: 15px; padding-left: 20px;">
-    <div class="title"><strong>Single-cell gene expression Heritability estimation with genotype x context INTeraction (scHINT)</strong></div>
+    <div class="title"><strong>Single-cell gene expression Heritability with genotype x cell-context INTeractions (scHINT)</strong></div>
     <div class="periodical"><small>Estimate cell-level expression heritability and context-dependent genetic regulation from large single-cell datasets.</small></div>
     <div class="links">
       <a href="https://www.medrxiv.org/content/10.64898/2026.11.23.26368758v1.full.pdf+html" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">Preprint</a>
@@ -110,7 +110,7 @@
     <div class="title"><strong>Set-regression with applications to subgroup analysis</strong></div>
     <div class="periodical"><small>Develop a new type of regression: set-regression for a target subgroup.</small></div>
     <div class="links">
-      <a href="https://onlinelibrary.wiley.com/doi/abs/10.1002/sim.9229" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">SIM 2021</a>
+      <a href="https://onlinelibrary.wiley.com/doi/abs/10.1002/sim.9229" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">SIM 2022</a>
     </div>
   </div>
 </div>
