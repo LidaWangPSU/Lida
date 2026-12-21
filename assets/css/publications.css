@@ -95,6 +95,10 @@ screen and (min-width: 480px) {
   margin-bottom: 2.2rem;
 }
 
+.publications ol.bibliography li:last-child {
+  margin-bottom: 0;
+}
+
 .publications ol.bibliography li .abbr {
   height: 8rem;
   margin-bottom: 0.5rem;
