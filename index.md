@@ -18,6 +18,7 @@ My CV is <a href="https://drive.google.com/file/d/1vP8bb642gygZC8j9zwBG1buyya5Y0
 - **[2025]** BASIC (axis-QTL) published in <a href="https://www.nature.com/articles/s41467-025-65643-w" target="_blank">Nature Communications</a>.
 - **[2025]** JOBS (single-cell eQTL atlas for autoimmune diseases) published in <a href="https://www.cell.com/cell-genomics/fulltext/S2666-979X(25)00076-X" target="_blank">Cell Genomics</a>.
 - **[2024]** EXPRESSO published in <a href="https://www.nature.com/articles/s41467-024-48143-1" target="_blank">Nature Communications</a>.
+- **[Nov 2023]** Plenary talk at ASHG 2023 (Washington, DC); selected as a **Predoctoral Trainee Research Excellence Finalist** (18/900).
 
 ## Research Interests {#research-interests}
 - Developing statistical models to characterize eQTL architecture at single-cell resolution and uncover context-specific genetic regulation of gene expression.
