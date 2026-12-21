@@ -11,15 +11,15 @@ I received my Ph.D. in Biostatistics from <a href="https://www.psu.edu/" target=
 My CV is <a href="https://drive.google.com/file/d/1vP8bb642gygZC8j9zwBG1buyya5Y0TR3/view?usp=sharing" target="_blank">here</a>.
 
 ## News {#news}
-- <span class="news-date">Nov 2026</span> Our scHINT preprint is out on <a href="https://www.medrxiv.org/content/10.64898/2026.11.23.26368758v1.full.pdf+html" target="_blank">medRxiv</a>.
-- <span class="news-date">Oct 2026</span> Platform talk at ASHG 2026 (Montreal); selected as a **Postdoctoral Trainee Research Excellence Finalist** (18/900).
-- <span class="news-date">Oct 2026</span> Poster at PQG 2026 (Boston); received a Registration Award.
-- <span class="news-date">May 2026</span> Platform talk at STATGEN 2026 (Atlanta).
-- <span class="news-date">Nov 2025</span> BASIC (axis-QTL) published in <a href="https://www.nature.com/articles/s41467-025-65643-w" target="_blank">Nature Communications</a>.
-- <span class="news-date">Apr 2025</span> JOBS (single-cell eQTL atlas for autoimmune diseases) published in <a href="https://www.cell.com/cell-genomics/fulltext/S2666-979X(25)00076-X" target="_blank">Cell Genomics</a>.
-- <span class="news-date">Nov 2024</span> Poster at ASHG 2024 (Denver); selected as a **Predoctoral Trainee Research Excellence Semi-Finalist** (60/900).
-- <span class="news-date">May 2024</span> EXPRESSO published in <a href="https://www.nature.com/articles/s41467-024-48143-1" target="_blank">Nature Communications</a>.
-- <span class="news-date">Nov 2023</span> Plenary talk at ASHG 2023 (Washington, DC); selected as a **Predoctoral Trainee Research Excellence Finalist** (18/900).
+- <span class="news-date">Nov 2026 </span>Our scHINT preprint is out on <a href="https://www.medrxiv.org/content/10.64898/2026.11.23.26368758v1.full.pdf+html" target="_blank">medRxiv</a>.
+- <span class="news-date">Oct 2026 </span>Platform talk at ASHG 2026 (Montreal); selected as a **Postdoctoral Trainee Research Excellence Finalist** (18/900).
+- <span class="news-date">Oct 2026 </span>Poster at PQG 2026 (Boston); received a Registration Award.
+- <span class="news-date">May 2026 </span>Platform talk at STATGEN 2026 (Atlanta).
+- <span class="news-date">Nov 2025 </span>BASIC (axis-QTL) published in <a href="https://www.nature.com/articles/s41467-025-65643-w" target="_blank">Nature Communications</a>.
+- <span class="news-date">Apr 2025 </span>JOBS (single-cell eQTL atlas for autoimmune diseases) published in <a href="https://www.cell.com/cell-genomics/fulltext/S2666-979X(25)00076-X" target="_blank">Cell Genomics</a>.
+- <span class="news-date">Nov 2024 </span>Poster at ASHG 2024 (Denver); selected as a **Predoctoral Trainee Research Excellence Semi-Finalist** (60/900).
+- <span class="news-date">May 2024 </span>EXPRESSO published in <a href="https://www.nature.com/articles/s41467-024-48143-1" target="_blank">Nature Communications</a>.
+- <span class="news-date">Nov 2023 </span>Plenary talk at ASHG 2023 (Washington, DC); selected as a **Predoctoral Trainee Research Excellence Finalist** (18/900).
 
 ## Research Interests {#research-interests}
 - Developing statistical models to characterize eQTL architecture at single-cell resolution and uncover context-specific genetic regulation of gene expression.
