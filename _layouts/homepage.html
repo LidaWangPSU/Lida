@@ -19,15 +19,15 @@
   <link rel="icon" media="(prefers-color-scheme:light)" href="{{ site.favicon }}" type="image/png" />
   <script src="./assets/js/favicon-switcher.js" type="application/javascript"></script>
 
-  <script src="{{ '/assets/js/theme-toggle.js' | relative_url }}"></script>
+  <script src="{{ '/assets/js/theme-toggle.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
 
   <link rel=stylesheet href=https://cdnjs.cloudflare.com/ajax/libs/academicons/1.8.6/css/academicons.min.css
     integrity="sha256-uFVgMKfistnJAfoCUQigIl+JfUaP47GrRKjf6CTPVmw=" crossorigin=anonymous>
   <link rel=stylesheet href=https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.11.2/css/all.min.css
     integrity="sha256-+N4/V/SbAFiW1MPBCXnfnP9QSN3+Keu+NlB+0ev/YKQ=" crossorigin=anonymous>
 
-  <link rel="stylesheet" href="./assets/css/style.css">
-  <link rel="stylesheet" href="./assets/css/publications.css">
+  <link rel="stylesheet" href="./assets/css/style.css?v={{ site.time | date: '%s' }}">
+  <link rel="stylesheet" href="./assets/css/publications.css?v={{ site.time | date: '%s' }}">
 
 </head>
 
@@ -145,7 +145,7 @@
 
     </footer>
   </div>
-  <script src="{{ '/assets/js/scrollspy.js' | relative_url }}"></script>
+  <script src="{{ '/assets/js/scrollspy.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
   <script src="{{ " /assets/js/scale.fix.js" | relative_url }}"></script>
   {% if site.google_analytics %}
   <script>
