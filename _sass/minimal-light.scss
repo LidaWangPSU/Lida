@@ -893,3 +893,22 @@ screen and (max-width: 960px) {
     width: 150px;
   }
 }
+
+/* News: fixed-width date column so items line up */
+#news + ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+#news + ul li {
+  padding-left: 5.6em;
+  text-indent: -5.6em;
+}
+
+.news-date {
+  display: inline-block;
+  width: 5.6em;
+  text-indent: 0;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
