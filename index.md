@@ -17,6 +17,7 @@ My CV is <a href="https://drive.google.com/file/d/1vP8bb642gygZC8j9zwBG1buyya5Y0
 - **[May 2026]** Oral talk at STATGEN 2026 (Atlanta).
 - **[Nov 2025]** BASIC (axis-QTL) published in <a href="https://www.nature.com/articles/s41467-025-65643-w" target="_blank">Nature Communications</a>.
 - **[Apr 2025]** JOBS (single-cell eQTL atlas for autoimmune diseases) published in <a href="https://www.cell.com/cell-genomics/fulltext/S2666-979X(25)00076-X" target="_blank">Cell Genomics</a>.
+- **[Nov 2024]** Poster at ASHG 2024 (Denver); selected as a **Predoctoral Trainee Research Excellence Semi-Finalist** (60/900).
 - **[May 2024]** EXPRESSO published in <a href="https://www.nature.com/articles/s41467-024-48143-1" target="_blank">Nature Communications</a>.
 - **[Nov 2023]** Plenary talk at ASHG 2023 (Washington, DC); selected as a **Predoctoral Trainee Research Excellence Finalist** (18/900).
 
