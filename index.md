@@ -15,9 +15,9 @@ My CV is <a href="https://drive.google.com/file/d/1vP8bb642gygZC8j9zwBG1buyya5Y0
 - **[Oct 2026]** Oral talk at ASHG 2026 (Montreal); selected as a **Postdoctoral Trainee Research Excellence Finalist** (18/900).
 - **[Oct 2026]** Poster at PQG 2026 (Boston); received a Registration Award.
 - **[May 2026]** Oral talk at STATGEN 2026 (Atlanta).
-- **[2026]** Judge for the ASHG DNA Day Essay Contest; Postdoctoral Trainee Award from the Association of Chinese Geneticists in America.
-- **[Jan 2026]** Seminar at the Single Cell and GWAS meeting, Harvard University.
-- **[2025]** BASIC published in <a href="https://www.nature.com/articles/s41467-025-65643-w" target="_blank">Nature Communications</a>; ASHG 2025 Reviewer's Choice Abstract.
+- **[2025]** BASIC (axis-QTL) published in <a href="https://www.nature.com/articles/s41467-025-65643-w" target="_blank">Nature Communications</a>.
+- **[2025]** JOBS (single-cell eQTL atlas for autoimmune diseases) published in <a href="https://www.cell.com/cell-genomics/fulltext/S2666-979X(25)00076-X" target="_blank">Cell Genomics</a>.
+- **[2024]** EXPRESSO published in <a href="https://www.nature.com/articles/s41467-024-48143-1" target="_blank">Nature Communications</a>.
 
 ## Research Interests {#research-interests}
 - Developing statistical models to characterize eQTL architecture at single-cell resolution and uncover context-specific genetic regulation of gene expression.
@@ -38,7 +38,6 @@ My CV is <a href="https://drive.google.com/file/d/1vP8bb642gygZC8j9zwBG1buyya5Y0
 
 ## Honors {#honors}
 - [2026] ASHG Postdoctoral Trainee Research Excellence **Finalist** (18/900)
-- [2025, 2024] ASHG Reviewer's Choice Abstract (top 10%)
 - [2024] Vernon M. Chinchilli, PhD Award for Excellence in Biostatistics, Penn State University
 - [2024] ASHG Predoctoral Trainee Research Excellence Semi-Finalist (60/900)
 - [2023] ASHG Predoctoral Trainee Research Excellence **Finalist** (18/900)
