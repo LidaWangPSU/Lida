@@ -15,9 +15,9 @@ My CV is <a href="https://drive.google.com/file/d/1vP8bb642gygZC8j9zwBG1buyya5Y0
 - **[Oct 2026]** Oral talk at ASHG 2026 (Montreal); selected as a **Postdoctoral Trainee Research Excellence Finalist** (18/900).
 - **[Oct 2026]** Poster at PQG 2026 (Boston); received a Registration Award.
 - **[May 2026]** Oral talk at STATGEN 2026 (Atlanta).
-- **[2025]** BASIC (axis-QTL) published in <a href="https://www.nature.com/articles/s41467-025-65643-w" target="_blank">Nature Communications</a>.
-- **[2025]** JOBS (single-cell eQTL atlas for autoimmune diseases) published in <a href="https://www.cell.com/cell-genomics/fulltext/S2666-979X(25)00076-X" target="_blank">Cell Genomics</a>.
-- **[2024]** EXPRESSO published in <a href="https://www.nature.com/articles/s41467-024-48143-1" target="_blank">Nature Communications</a>.
+- **[Nov 2025]** BASIC (axis-QTL) published in <a href="https://www.nature.com/articles/s41467-025-65643-w" target="_blank">Nature Communications</a>.
+- **[Apr 2025]** JOBS (single-cell eQTL atlas for autoimmune diseases) published in <a href="https://www.cell.com/cell-genomics/fulltext/S2666-979X(25)00076-X" target="_blank">Cell Genomics</a>.
+- **[May 2024]** EXPRESSO published in <a href="https://www.nature.com/articles/s41467-024-48143-1" target="_blank">Nature Communications</a>.
 - **[Nov 2023]** Plenary talk at ASHG 2023 (Washington, DC); selected as a **Predoctoral Trainee Research Excellence Finalist** (18/900).
 
 ## Research Interests {#research-interests}
@@ -29,11 +29,11 @@ My CV is <a href="https://drive.google.com/file/d/1vP8bb642gygZC8j9zwBG1buyya5Y0
 {% include_relative _includes/projects.md %}
 
 ## Selected Publications {#publications}
-- [2026] **Wang, L.**, Gusev, A., et al. <a href="https://www.medrxiv.org/content/10.64898/2026.11.23.26368758v1.full.pdf+html" target="_blank">Single-cell gene expression heritability informed by genotype x cell-context interactions.</a> medRxiv (2026). <em>ASHG 2026 Postdoctoral Finalist</em>
-- [2025] **Wang, L.**†, Gao, S.†, et al. <a href="https://www.nature.com/articles/s41467-025-65643-w" target="_blank">Integrating axis quantitative trait loci looks beyond cell types and offers insights into brain-related traits.</a> Nat Commun 16, 10606 (2025). <em>ASHG 2025 Reviewer's Choice Abstract</em>
-- [2025] **Wang, L.**†, Markus, H.†, et al. <a href="https://www.cell.com/cell-genomics/fulltext/S2666-979X(25)00076-X" target="_blank">An atlas of single-cell eQTLs dissects autoimmune disease genes and identifies novel drug classes for treatment.</a> Cell Genomics (2025). <em>ASHG 2023 Predoctoral Finalist and Plenary Talk</em>
-- [2024] **Wang, L.**†, Khunsriraksakul, C.†, et al. <a href="https://www.nature.com/articles/s41467-024-48143-1" target="_blank">Integrating single cell expression quantitative trait loci summary statistics to understand complex trait risk genes.</a> Nat Commun 15, 4260 (2024). <em>STATGEN 2024 Platform Talk</em>
-- [2022] Yuan, A., **Wang, L.**, Tan, M. T. <a href="https://onlinelibrary.wiley.com/doi/abs/10.1002/sim.9229" target="_blank">Set-regression with applications to subgroup analysis.</a> Statistics in Medicine 41(1), 180-193 (2022).
+- [Nov 2026] **Wang, L.**, Gusev, A., et al. <a href="https://www.medrxiv.org/content/10.64898/2026.11.23.26368758v1.full.pdf+html" target="_blank">Single-cell gene expression heritability informed by genotype x cell-context interactions.</a> medRxiv (2026). <em>ASHG 2026 Postdoctoral Finalist</em>
+- [Nov 2025] **Wang, L.**†, Gao, S.†, et al. <a href="https://www.nature.com/articles/s41467-025-65643-w" target="_blank">Integrating axis quantitative trait loci looks beyond cell types and offers insights into brain-related traits.</a> Nat Commun 16, 10606 (2025). <em>ASHG 2025 Reviewer's Choice Abstract</em>
+- [Apr 2025] **Wang, L.**†, Markus, H.†, et al. <a href="https://www.cell.com/cell-genomics/fulltext/S2666-979X(25)00076-X" target="_blank">An atlas of single-cell eQTLs dissects autoimmune disease genes and identifies novel drug classes for treatment.</a> Cell Genomics 5(4), 100820 (2025). <em>ASHG 2023 Predoctoral Finalist and Plenary Talk</em>
+- [May 2024] **Wang, L.**†, Khunsriraksakul, C.†, et al. <a href="https://www.nature.com/articles/s41467-024-48143-1" target="_blank">Integrating single cell expression quantitative trait loci summary statistics to understand complex trait risk genes.</a> Nat Commun 15, 4260 (2024). <em>STATGEN 2024 Platform Talk</em>
+- [Jan 2022] Yuan, A., **Wang, L.**, Tan, M. T. <a href="https://onlinelibrary.wiley.com/doi/abs/10.1002/sim.9229" target="_blank">Set-regression with applications to subgroup analysis.</a> Statistics in Medicine 41(1), 180-193 (2022).
 
 † Co-first authors. Full list on <a href="https://scholar.google.com/citations?user=HpcTwCMAAAAJ" target="_blank">Google Scholar</a>.
 
