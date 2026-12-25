@@ -16,6 +16,7 @@ My CV is <a href="https://drive.google.com/file/d/1vP8bb642gygZC8j9zwBG1buyya5Y0
 - <span class="news-date">Oct 2026 </span>Poster at PQG 2026 (Boston); received a Registration Award.
 - <span class="news-date">May 2026 </span>Platform talk at STATGEN 2026 (Atlanta).
 - <span class="news-date">Nov 2025 </span>BASIC (axis-QTL) published in <a href="https://www.nature.com/articles/s41467-025-65643-w" target="_blank">Nature Communications</a>.
+- <span class="news-date">Oct 2025 </span>Poster at ASHG 2025 (Boston); received an ASHG Travel Award.
 - <span class="news-date">Apr 2025 </span>JOBS (single-cell eQTL atlas for autoimmune diseases) published in <a href="https://www.cell.com/cell-genomics/fulltext/S2666-979X(25)00076-X" target="_blank">Cell Genomics</a>.
 - <span class="news-date">Nov 2024 </span>Poster at ASHG 2024 (Denver); selected as a **Predoctoral Trainee Research Excellence Semi-Finalist** (60/900).
 - <span class="news-date">May 2024 </span>EXPRESSO published in <a href="https://www.nature.com/articles/s41467-024-48143-1" target="_blank">Nature Communications</a>.
