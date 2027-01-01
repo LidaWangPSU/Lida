@@ -912,3 +912,9 @@ screen and (max-width: 960px) {
   font-weight: 600;
   font-variant-numeric: tabular-nums;
 }
+
+/* Fixed-width month so the years line up too */
+.news-month {
+  display: inline-block;
+  width: 2em;
+}
